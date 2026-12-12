@@ -1,0 +1,8 @@
+{
+  "name": "retry-guard",
+  "version": "0.1.0",
+  "description": "同一の失敗が3回続いた4回目の同一ツール呼び出しを遮断し、診断と本人判断へ切り替えさせる",
+  "author": {
+    "name": "yuma"
+  }
+}
